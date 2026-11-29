@@ -15,9 +15,9 @@ submission: https://github.com/phoenixgonbr/umbrel
 repo: https://github.com/nodejs/node
 support: https://github.com/nodejs/node/issues
 gallery:
-  - gallery/dashboard.svg
-  - gallery/projects.svg
-  - gallery/logs.svg
+  - gallery/dashboard.png
+  - gallery/projects.png
+  - gallery/logs.png
 releaseNotes: >-
   Aplicacao base Node.js para desenvolvimento e personalizacao.
 dependencies: []
