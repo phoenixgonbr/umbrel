@@ -1,19 +1,22 @@
 manifestVersion: 1
-id: nodejs
+id: phoenixgonbr-nodejs
 name: Node.js
-tagline: Base para aplicações Node.js
-category: developer
+tagline: Base para aplicacoes Node.js
+icon: https://nodejs.org/static/images/logo.svg
+category: Development
 version: "1.0.0"
 port: 3000
 description: >-
-  Uma base simples para executar aplicações Node.js no Umbrel.
+  Uma base simples para executar aplicacoes Node.js no Umbrel.
 developer: Node.js Foundation
 website: https://nodejs.org/
+submitter: phoenixgonbr
+submission: https://github.com/phoenixgonbr/umbrel
 repo: https://github.com/nodejs/node
 support: https://github.com/nodejs/node/issues
 releaseNotes: >-
-  Aplicação base Node.js para desenvolvimento e personalização.
-dependencies:
+  Aplicacao base Node.js para desenvolvimento e personalizacao.
+dependencies: []
 path: ""
-defaultUsername: "none"
-defaultPassword: "none"
+defaultUsername: ""
+defaultPassword: ""
