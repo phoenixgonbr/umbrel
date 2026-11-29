@@ -1,0 +1,19 @@
+manifestVersion: 1
+id: nodejs
+name: Node.js
+tagline: Base para aplicações Node.js
+category: developer
+version: "1.0.0"
+port: 3000
+description: >-
+  Uma base simples para executar aplicações Node.js no Umbrel.
+developer: Node.js Foundation
+website: https://nodejs.org/
+repo: https://github.com/nodejs/node
+support: https://github.com/nodejs/node/issues
+releaseNotes: >-
+  Aplicação base Node.js para desenvolvimento e personalização.
+dependencies:
+path: ""
+defaultUsername: "none"
+defaultPassword: "none"
