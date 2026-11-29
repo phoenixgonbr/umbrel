@@ -2,7 +2,7 @@ manifestVersion: 1
 id: phoenixgonbr-nodejs
 name: Node.js
 tagline: Base para aplicacoes Node.js
-icon: https://nodejs.org/static/images/logo.svg
+icon: https://nodejs.org/static/logos/jsIconGreen.svg
 category: Development
 version: "1.0.0"
 port: 3000
