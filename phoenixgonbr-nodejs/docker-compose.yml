@@ -11,14 +11,16 @@ services:
     image: node:22-alpine
     user: 1000:1000
     restart: on-failure
-    working_dir: /app
+    working_dir: /workspace
     environment:
-      START_COMMAND: >-
-        node -e "require('http').createServer((request, response) => {
-        response.end('Node.js app is running'); }).listen(3000, '0.0.0.0')"
+      START_COMMAND: ""
     command:
       - sh
       - -c
-      - exec $$START_COMMAND
+      - |
+        if [ -n "$$START_COMMAND" ]; then
+          exec sh -c "$$START_COMMAND"
+        fi
+        exec node -e 'require("http").createServer((request, response) => { response.end("Node.js app is running"); }).listen(3000, "0.0.0.0")'
     volumes:
       - ${APP_DATA_DIR}/data:/app
