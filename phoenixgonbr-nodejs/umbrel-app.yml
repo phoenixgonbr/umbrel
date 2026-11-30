@@ -4,7 +4,7 @@ name: Node.js
 tagline: Base para aplicacoes Node.js
 icon: https://nodejs.org/static/logos/jsIconGreen.svg
 category: Development
-version: "1.0.1"
+version: "1.0.2"
 port: 3000
 description: >-
   Uma base simples para executar aplicacoes Node.js no Umbrel.
@@ -15,9 +15,9 @@ submission: https://github.com/phoenixgonbr/umbrel
 repo: https://github.com/nodejs/node
 support: https://github.com/nodejs/node/issues
 gallery:
-  - gallery/phoenixgonbr-nodejs-dashboard.png
-  - gallery/phoenixgonbr-nodejs-projects.png
-  - gallery/phoenixgonbr-nodejs-logs.png
+  - https://raw.githubusercontent.com/phoenixgonbr/umbrel/main/gallery/phoenixgonbr-nodejs-dashboard.png
+  - https://raw.githubusercontent.com/phoenixgonbr/umbrel/main/gallery/phoenixgonbr-nodejs-projects.png
+  - https://raw.githubusercontent.com/phoenixgonbr/umbrel/main/gallery/phoenixgonbr-nodejs-logs.png
 releaseNotes: >-
   Aplicacao base Node.js para desenvolvimento e personalizacao.
 dependencies: []
