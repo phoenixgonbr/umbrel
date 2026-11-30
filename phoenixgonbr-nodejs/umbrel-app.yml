@@ -4,7 +4,7 @@ name: Node.js
 tagline: Base para aplicacoes Node.js
 icon: https://nodejs.org/static/logos/jsIconGreen.svg
 category: Development
-version: "1.0.0"
+version: "1.0.1"
 port: 3000
 description: >-
   Uma base simples para executar aplicacoes Node.js no Umbrel.
