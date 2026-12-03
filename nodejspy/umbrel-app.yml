@@ -1,0 +1,23 @@
+manifestVersion: 1
+id: phoenixgonbr-nodejspy
+name: Node.js + Python
+tagline: Ambiente com Node.js e Python
+icon: "https://imglink.cc/cdn/8BVq_ofR2z.svg"
+category: Development
+version: "1.0.0"
+port: 3000
+description: >-
+  Ambiente para executar aplicacoes Node.js e Python no Umbrel.
+developer: phoenixgonbr
+website: https://github.com/phoenixgonbr/umbrel
+submitter: phoenixgonbr
+submission: https://github.com/phoenixgonbr/umbrel
+repo: https://github.com/phoenixgonbr/umbrel
+support: https://github.com/phoenixgonbr/umbrel/issues
+gallery: []
+releaseNotes: >-
+  Ambiente combinado com Node.js LTS e Python.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""

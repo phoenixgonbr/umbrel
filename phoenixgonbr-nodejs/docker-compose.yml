@@ -8,8 +8,8 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: node:22-alpine
-    user: 1000:1000
+    image: node:lts-alpine
+    user: "1000:1000"
     restart: on-failure
     working_dir: /workspace
     environment:
